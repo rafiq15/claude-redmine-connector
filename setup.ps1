@@ -22,7 +22,7 @@
 [CmdletBinding()]
 param(
     [string]$ApiKey,
-    [string]$RedmineUrl = "https://redmine.example.com/redmine",
+    [string]$RedmineUrl = "https://redmine.example.com",
     [switch]$EnableWrite,
     [switch]$Rebuild,
     [switch]$SkipValidation,
