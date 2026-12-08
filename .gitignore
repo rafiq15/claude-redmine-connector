@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.vscode/
+.claude/
+*.bak-*
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
